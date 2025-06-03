@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "537576777328",
+    "project_id": "tessst-d1f53",
+    "storage_bucket": "tessst-d1f53.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:537576777328:android:94d399883da963706df6b5",
+        "android_client_info": {
+          "package_name": "com.example.confiig"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBbGRn7Uyw-naheUG13TgBHb6F1zpJ_xlY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
